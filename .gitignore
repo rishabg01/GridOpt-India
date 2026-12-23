@@ -1,0 +1,4 @@
+
+# GridOpt India - Raw datasets
+/data/raw/*
+!/data/raw/.gitkeep
