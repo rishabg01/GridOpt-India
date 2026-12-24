@@ -1,0 +1,13 @@
+numpy
+pandas
+matplotlib
+seaborn
+openpyxl
+scikit-learn
+scipy
+pvlib
+pulp
+sqlalchemy
+mysql-connector-python
+jupyter
+pypdf
