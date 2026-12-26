@@ -1,0 +1,4 @@
+year,total_rows,expected_year_hours,sentinel_values,invalid_timestamps,duplicate_timestamps,missing_hours,missing_irradiance,missing_temperature,missing_humidity,missing_wind_speed,negative_irradiance,invalid_humidity,negative_wind_speed,maximum_irradiance,minimum_temperature,maximum_temperature,status
+2023,8784,8760,0,0,0,0,0,0,0,0,0,0,0,1035.55,4.36,42.8,Checked
+2024,8808,8784,0,0,0,0,0,0,0,0,0,0,0,1019.58,5.74,46.38,Checked
+2025,8784,8760,0,0,0,0,0,0,0,0,0,0,0,1012.58,5.65,43.66,Checked
